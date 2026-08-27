@@ -2,12 +2,12 @@
 <html lang="zxx">
     <head>
         <meta charset="utf-8">
-        <title>Seaside Hotel</title>
+        <title>Seaside Portal - Luxury Travel, Editorial Stories &amp; Destination Details</title>
         <link rel="icon" href="images/icon.png" type="image/gif" sizes="16x16">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta name="description" content="">
-        <meta name="keywords" content="">
-        <meta name="author" content="">
+        <meta name="description" content="Seaside Portal - Premier online destination for luxury travel guides, architectural reviews, coastal lifestyle, and hospitality journalism.">
+        <meta name="keywords" content="luxury travel, destination guide, seaside journal, resort details, travel blog, coastal living">
+        <meta name="author" content="Seaside Editorial">
 
         <!-- CSS Files
         ================================================== -->
@@ -22,6 +22,115 @@
 
         <!-- color scheme -->
         <link rel="stylesheet" href="css/colors/brown.css" type="text/css" id="colors">
+
+        <style>
+            /* Ensure Supersized background images are visible */
+            #supersized {
+                z-index: 0 !important;
+            }
+            #supersized li {
+                z-index: 0 !important;
+            }
+            #supersized li.prevslide {
+                z-index: 1 !important;
+            }
+            #supersized li.activeslide {
+                z-index: 2 !important;
+            }
+            body {
+                background: #18191b !important;
+            }
+            #wrapper, #content {
+                background: transparent !important;
+            }
+            #section-hero {
+                background: transparent !important;
+                height: 100vh;
+                min-height: 100vh;
+                position: relative;
+                overflow: hidden;
+            }
+            #section-hero .slider-overlay {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: 3;
+            }
+            #section-hero #slidecaption {
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                z-index: 4;
+            }
+            #section-hero #controls-wrapper {
+                position: absolute;
+                bottom: 30px;
+                left: 0;
+                width: 100%;
+                z-index: 10;
+                display: block !important;
+            }
+            #section-hero #controls {
+                overflow: hidden;
+                height: 100%;
+                position: relative;
+                text-align: left;
+                z-index: 1;
+                padding-left: 20px;
+            }
+            #section-hero #slidecounter {
+                display: inline-block !important;
+                float: left !important;
+                color: #ffffff !important;
+                font-family: 'Montserrat', sans-serif !important;
+                font-size: 14px !important;
+                font-weight: 500 !important;
+                line-height: 42px !important;
+                margin: 0px 10px 0 15px !important;
+                letter-spacing: 1px !important;
+                opacity: 1 !important;
+                visibility: visible !important;
+            }
+            #section-hero #slidecounter .slidenumber,
+            #section-hero #slidecounter .totalslides {
+                color: #ffffff !important;
+                font-weight: 700 !important;
+                font-size: 14px !important;
+            }
+            #section-hero #prevslide,
+            #section-hero #nextslide {
+                position: absolute;
+                bottom: 30px;
+                z-index: 10;
+            }
+            #section-hero #progress-back {
+                position: absolute;
+                bottom: 0;
+                z-index: 10;
+            }
+            /* Ensure all other sections and footer sit on top of supersized when scrolling */
+            .quick-highlights-bar,
+            #section-about,
+            #section-details,
+            #section-features,
+            #section-blog,
+            #section-spotlight,
+            #section-gallery,
+            #section-testimonials,
+            #section-newsletter,
+            #section-contact-info,
+            footer {
+                position: relative;
+                z-index: 10;
+            }
+            #section-about {
+                background: #18191b;
+            }
+        </style>
     </head>
 
     <body>
@@ -35,7 +144,7 @@
                             <!-- logo begin -->
                             <div id="logo">
                                 <a href="index.html">
-                                    <img class="logo" src="images/logo.png" alt="">
+                                    <img class="logo" src="images/logo.png" alt="Seaside Portal">
                                 </a>
                             </div>
                             <!-- logo close -->
@@ -66,39 +175,34 @@
                             <div class="pt80 pb80">
                                 <div class="mo-nav text-center">
                                     <a href="index.html">
-                                        <img class="logo" src="images/logo.png" alt="">
+                                        <img class="logo" src="images/logo.png" alt="Seaside Portal">
                                     </a>
 
                                     <div class="spacer-single"></div>
 
                                     <!-- mainmenu begin -->
                                     <ul id="mo-menu">
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="about.html">About Portal</a></li>
                                         <li>
-                                            Home
+                                            <a href="#section-details">Destination Details</a>
                                             <ul>
-                                                <li><a href="index.html">Fullscreen Slider</a></li>
-                                                <li><a href="index-slider-2.html">Fullscreen Slider 2</a></li>
-                                                <li><a href="index-slider-3.html">Fullscreen Slider 3</a></li>
-                                                <li><a href="index-full-page.html">Full Page</a></li>
-                                                <li><a href="index-video-background.html">Fullsreen Video</a></li>
-                                                <li><a href="index-room-slider-1.html">New: Room Slider 1</a></li>
-                                                <li><a href="index-snowy.html">New: Slider + Snow</a></li>
+                                                <li><a href="#section-details">Retreat Profiles</a></li>
+                                                <li><a href="#section-features">Experiences &amp; Amenities</a></li>
+                                                <li><a href="#section-spotlight">Editorial Pillars</a></li>
+                                                <li><a href="room.html">All Destinations</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href="about.html">About</a></li>
                                         <li>
-                                            Rooms
+                                            <a href="blog.html">Editorial &amp; Blog</a>
                                             <ul>
-                                                <li><a href="room-2-cols.html">2 Columns</a></li>
-                                                <li><a href="room.html">3 Columns</a></li>
-                                                <li><a href="room-single.html">Room Single</a></li>
+                                                <li><a href="blog.html">All Articles</a></li>
+                                                <li><a href="blog-single.html">Featured Article</a></li>
+                                                <li><a href="#section-blog">Latest Dispatches</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href="booking.html">Booking</a></li>
-                                        <li><a href="offer.html">Offers</a></li>
-                                        <li><a href="blog.html">Blog</a></li>
-                                        <li><a href="gallery.html">Gallery</a></li>
-                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="gallery.html">Visual Gallery</a></li>
+                                        <li><a href="contact.html">Editorial Bureau / Contact</a></li>
                                     </ul>
                                     <!-- mainmenu close -->
 
@@ -108,58 +212,724 @@
                     </div>
                 </div>
             </div>
-        </div>
-        <!-- menu overlay close -->
+            <!-- menu overlay close -->
 
-        <!-- content begin -->
-        <div id="content" class="no-bottom no-top">
+            <!-- content begin -->
+            <div id="content" class="no-bottom no-top">
 
-            <!-- float text begin -->
-            <div class="float-text">
-                <div class="de_social-icons">
-                    <a href="#"><i class="fa fa-facebook fa-lg"></i></a>
-                    <a href="#"><i class="fa fa-twitter fa-lg"></i></a>
-                    <a href="#"><i class="fa fa-instagram fa-lg"></i></a>
+                <!-- float text begin -->
+                <div class="float-text">
+                    <div class="de_social-icons">
+                        <a href="#"><i class="fa fa-facebook fa-lg"></i></a>
+                        <a href="#"><i class="fa fa-twitter fa-lg"></i></a>
+                        <a href="#"><i class="fa fa-instagram fa-lg"></i></a>
+                        <a href="#"><i class="fa fa-pinterest fa-lg"></i></a>
+                    </div>
+                    <span><a href="#section-blog">The Journal</a></span>
                 </div>
-                <span><a href="#">Book Now</a></span>
-            </div>
-            <!-- float text close --> 
+                <!-- float text close --> 
 
-            <div class='slider-overlay'></div>
+                <!-- hero supersized section begin -->
+                <section id="section-hero" class="no-top no-bottom" aria-label="section-slider">
+                    <div class='slider-overlay'></div>
 
-            <div id="slidecaption"></div>
+                    <div id="slidecaption"></div>
 
-            <div class="container">    
-            <div id="prevthumb"></div>
-                <div id="nextthumb"></div>
-                
-                <!--Arrow Navigation-->
-                <a id="prevslide" class="load-item"></a>
-                <a id="nextslide" class="load-item"></a>
-                
-            <!--Time Bar-->
-                <div id="progress-back" class="load-item">
-                    <div id="progress-bar"></div>
-                </div>
-                <!--Control Bar-->
-                <div id="controls-wrapper" class="load-item">
-                    <div id="controls">
+                    <div class="container">    
+                        <div id="prevthumb"></div>
+                        <div id="nextthumb"></div>
                         
-                        <a id="play-button"><span id="pauseplay" class="play"></span></a>
-                    
-                        <!--Slide counter-->
-                        <div id="slidecounter">
-                            <span class="slidenumber"></span> / <span class="totalslides"></span>
+                        <!--Arrow Navigation-->
+                        <a id="prevslide" class="load-item"></a>
+                        <a id="nextslide" class="load-item"></a>
+                        
+                        <!--Time Bar-->
+                        <div id="progress-back" class="load-item">
+                            <div id="progress-bar"></div>
                         </div>
-                        
-                        <!--Navigation-->
-                        <ul id="slide-list"></ul>
-                        
+                        <!--Control Bar-->
+                        <div id="controls-wrapper" class="load-item">
+                            <div id="controls">
+                                
+                                <a id="play-button"><span id="pauseplay" class="play"></span></a>
+                            
+                                <!--Slide counter-->
+                                <div id="slidecounter">
+                                    <span class="slidenumber">1</span> / <span class="totalslides">3</span>
+                                </div>
+                                
+                                <!--Navigation-->
+                                <ul id="slide-list"></ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- hero supersized section close -->
+
+                <!-- quick highlights bar begin -->
+                <div class="quick-highlights-bar no-top no-bottom bg-color text-light">
+                    <div class="container-fluid">
+                        <div class="row g-0">
+                            <div class="col-lg-3 col-md-6 p-3" data-bgcolor="rgba(0, 0, 0, .2)">
+                                <div class="info-box padding20">
+                                    <i class="fa fa-newspaper-o"></i>
+                                    <div class="info-box_text">
+                                        <div class="info-box_title">250+ Editorial Guides</div>
+                                        <div class="info-box_subtite">Curated travel &amp; hospitality journalism</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 p-3" data-bgcolor="rgba(0, 0, 0, .35)">
+                                <div class="info-box padding20">
+                                    <i class="fa fa-compass"></i>
+                                    <div class="info-box_text">
+                                        <div class="info-box_title">45+ Coastal Retreats</div>
+                                        <div class="info-box_subtite">In-depth architectural &amp; design reviews</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 p-3" data-bgcolor="rgba(0, 0, 0, .5)">
+                                <div class="info-box padding20">
+                                    <i class="fa fa-camera-retro"></i>
+                                    <div class="info-box_text">
+                                        <div class="info-box_title">Exclusive Visual Essays</div>
+                                        <div class="info-box_subtite">High-resolution photojournalism</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-3 col-md-6 p-3" data-bgcolor="rgba(0, 0, 0, .65)">
+                                <div class="info-box padding20">
+                                    <i class="fa fa-envelope-open-o"></i>
+                                    <div class="info-box_text">
+                                        <div class="info-box_title">Weekly Journal Digest</div>
+                                        <div class="info-box_subtite">Direct to 50k+ discerning readers</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="clearfix"></div>
+                        </div>
                     </div>
                 </div>
-                </div>
+                <!-- quick highlights bar close -->
 
-            
+                <!-- section intro begin -->
+                <section id="section-about" class="pt80 pb80">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-3 col-6">
+                                <div class="spacer-double sm-hide"></div>
+                                <img src="images/misc/1.jpg" alt="Coastal Architecture" class="img-responsive wow fadeInUp" data-wow-duration="1s">
+                            </div>
+
+                            <div class="col-lg-3 col-6">
+                                <img src="images/misc/2.jpg" alt="Luxury Hospitality" class="img-responsive wow fadeInUp" data-wow-duration="1.5s">
+                            </div>
+                            
+                            <div class="col-lg-6 wow fadeIn">
+                                <div class="padding20">
+                                    <h4>Welcome to Seaside Portal</h4>
+                                    <h2 class="title mb10">Documenting The World's Finest Coastal Living &amp; Hospitality
+                                        <span class="small-border"></span>
+                                    </h2>
+
+                                    <p>Seaside Portal is an independent digital magazine and destination archive dedicated to documenting architectural marvels, boutique hospitality sanctuaries, culinary craftsmanship, and serene coastal lifestyles across the globe.</p>
+                                    
+                                    <p>Our editorial team traverses the shores of the Mediterranean, the Caribbean, Southeast Asia, and the Pacific to provide unbiased reviews, local cultural perspectives, and immersive visual storytelling for discerning travelers and design aficionados alike.</p>
+
+                                    <div class="row g-3 mt-2 mb-4">
+                                        <div class="col-sm-6">
+                                            <ul class="d-list-check list-unstyled">
+                                                <li><i class="fa fa-check id-color me-2"></i> In-depth destination profiles</li>
+                                                <li><i class="fa fa-check id-color me-2"></i> Authentic culinary dispatches</li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-sm-6">
+                                            <ul class="d-list-check list-unstyled">
+                                                <li><i class="fa fa-check id-color me-2"></i> Design &amp; architectural essays</li>
+                                                <li><i class="fa fa-check id-color me-2"></i> High-definition photo essays</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+
+                                    <a href="about.html" class="btn-line"><span>Read Our Editorial Story</span></a>
+                                </div>
+                            </div>
+                            
+                            <div class="clearfix"></div>
+                        </div>
+                    </div>
+                </section>
+                <!-- section intro close -->
+
+                <!-- section details begin -->
+                <section id="section-details" class="jarallax">
+                    <img src="images/background/7.jpg" class="jarallax-img" alt="">
+                    <div class="container">
+                        <div class="row gx-4">
+                            <div class="col-lg-12 text-center">
+                                <h4>Featured Profiles</h4>
+                                <h2 class="title center">Destination &amp; Retreat Details
+                                    <span class="small-border"></span>
+                                </h2>
+                                <p class="lead mb50">Explore comprehensive overviews of iconic coastal retreats, architectural aesthetics, and location narratives.</p>
+                            </div>
+
+                            <!-- Card 1 -->
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="de-room">
+                                    <div class="d-image">
+                                        <div class="d-label">Featured Review</div>
+                                        <div class="d-details">
+                                            <span class="d-meta-1">
+                                                <img src="images/ui/floorplan.svg" alt="">Amalfi Coast
+                                            </span>
+                                            <span class="d-meta-2">
+                                                <img src="images/ui/view.svg" alt="">Cliffside View
+                                            </span>
+                                        </div>
+                                        <a href="blog-single.html">
+                                            <img src="images/room/1.jpg" class="img-fluid" alt="The Azure Cliffside Sanctuary">
+                                            <img src="images/room/1-alt.jpg" class="d-img-hover img-fluid" alt="The Azure Cliffside Sanctuary Hover">
+                                        </a>
+                                    </div>
+                                    
+                                    <div class="d-text">
+                                        <h3>The Azure Cliffside Sanctuary</h3>
+                                        <p>Perched high above turquoise waters, this detailed review explores panoramic cantilevered terraces, organic limewash walls, and immersive open-air living spaces designed for tranquility.</p>
+                                        <a href="blog-single.html" class="btn-line"><span>Read Full Review</span></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="de-room">
+                                    <div class="d-image">
+                                        <div class="d-label">Design Spotlight</div>
+                                        <div class="d-details">
+                                            <span class="d-meta-1">
+                                                <img src="images/ui/floorplan.svg" alt="">Bora Bora
+                                            </span>
+                                            <span class="d-meta-2">
+                                                <img src="images/ui/view.svg" alt="">Lagoon View
+                                            </span>
+                                        </div>
+                                        <a href="blog-single.html">
+                                            <img src="images/room/2.jpg" class="img-fluid" alt="The Palm Horizon Pavilion">
+                                            <img src="images/room/2-alt.jpg" class="d-img-hover img-fluid" alt="The Palm Horizon Pavilion Hover">
+                                        </a>
+                                    </div>
+                                    
+                                    <div class="d-text">
+                                        <h3>The Palm Horizon Pavilion</h3>
+                                        <p>A deep dive into bioclimatic coastal architecture, blending minimalist Scandinavian lines with indigenous tropical timbers, open verandas, and private seawater infinity pools.</p>
+                                        <a href="blog-single.html" class="btn-line"><span>Read Full Review</span></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="col-lg-4 col-md-6 mb-4">
+                                <div class="de-room">
+                                    <div class="d-image">
+                                        <div class="d-label">Historic Estate</div>
+                                        <div class="d-details">
+                                            <span class="d-meta-1">
+                                                <img src="images/ui/floorplan.svg" alt="">Santorini
+                                            </span>
+                                            <span class="d-meta-2">
+                                                <img src="images/ui/view.svg" alt="">Caldera View
+                                            </span>
+                                        </div>
+                                        <a href="blog-single.html">
+                                            <img src="images/room/3.jpg" class="img-fluid" alt="The Grand Caldera Estate">
+                                            <img src="images/room/3-alt.jpg" class="d-img-hover img-fluid" alt="The Grand Caldera Estate Hover">
+                                        </a>
+                                    </div>
+                                    
+                                    <div class="d-text">
+                                        <h3>The Grand Caldera Estate</h3>
+                                        <p>Explore the historical restoration of a 19th-century maritime captain's residence into a haven of slow living, featuring traditional volcanic masonry and shaded courtyards.</p>
+                                        <a href="blog-single.html" class="btn-line"><span>Read Full Review</span></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+                <!-- section details close -->
+
+                <!-- section features begin -->
+                <section id="section-features" class="pt80 pb80" data-bgcolor="#1a1b1d">
+                    <div class="container">
+                        <div class="row gx-4">
+                            <div class="col-lg-12 text-center">
+                                <h4>Hospitality &amp; Lifestyle</h4>
+                                <h2 class="title center">Curated Experience Details
+                                    <span class="small-border"></span>
+                                </h2>
+                                <p class="lead mb50">Discover the hallmark elements that define world-class coastal living, gastronomy, and holistic relaxation.</p>
+                            </div>
+                        </div>
+
+                        <div class="row g-4">
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/restaurant-svgrepo-com.svg" alt="Artisanal Gastronomy"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Artisanal Gastronomy</h3>
+                                        <p>Detailed culinary chronicles exploring Michelin-starred chefs, sustainable seafood foraging, farm-to-table ethics, and regional wine pairings.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/swimming-pool-svgrepo-com.svg" alt="Aquatic Architecture"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Aquatic Architecture</h3>
+                                        <p>Comprehensive design breakdowns of oceanfront infinity pools, seawater thermal baths, underwater sound systems, and sun deck layouts.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/fitness-gym-svgrepo-com.svg" alt="Vitality &amp; Movement"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Vitality &amp; Movement</h3>
+                                        <p>Reviews of open-air pilates pavilions, biomechanical fitness suites, guided sunrise ocean paddles, and holistic movement masterclasses.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/coffee-table-svgrepo-com.svg" alt="Mixology &amp; Lounges"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Mixology &amp; Lounges</h3>
+                                        <p>Spotlights on botanical mixology bars, curated library salons, sunset rooftop terraces, and artisan coffee roasting collectives.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/meeting-explain-svgrepo-com.svg" alt="Creative Retreats"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Creative Gatherings</h3>
+                                        <p>Acoustic spaces, beachfront writer's workshops, curated salon events, and executive thought-leadership venues surrounded by nature.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="box-icon">
+                                    <span class="icon bg-color"><img src="images/svg/safebox-svgrepo-com.svg" alt="Eco &amp; Marine Conservation"></span>
+                                    <div class="text">
+                                        <h3 class="style-1">Eco &amp; Marine Conservation</h3>
+                                        <p>In-depth coverage on renewable solar microgrids, coral reef restoration programs, single-use plastic eradication, and indigenous biodiversity.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- section features close -->
+
+                <!-- section blog begin -->
+                <section id="section-blog" class="jarallax">
+                    <img src="images/background/3.jpg" class="jarallax-img" alt="">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-12 text-center">
+                                <h4>The Seaside Journal</h4>
+                                <h2 class="title center">Latest Articles &amp; Editorial Dispatches
+                                    <span class="small-border"></span>
+                                </h2>
+                                <p class="lead mb50">Thoughtful essays, travel narratives, and destination dispatches penned by our global editorial contributors.</p>
+                            </div>
+                        </div>
+
+                        <div class="row g-4">
+                            <!-- Blog Item 1 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">October 18, 2024</span>
+                                                <h3>The Rebirth of Mediterranean Coastal Architecture</h3>
+                                                <p>How contemporary designers are redefining seaside spaces through minimalist stone arches, passive cooling, and native flora.</p>
+                                                <h5 class="d-tag">Architecture</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/1.jpg" class="img-fluid" alt="The Rebirth of Mediterranean Coastal Architecture">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Blog Item 2 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">November 05, 2024</span>
+                                                <h3>The Art of Ocean-to-Table Gastronomy</h3>
+                                                <p>A culinary journey through remote fishing ports and coastal kitchens creating transformative multi-course tasting menus.</p>
+                                                <h5 class="d-tag">Culinary</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/2.jpg" class="img-fluid" alt="The Art of Ocean-to-Table Gastronomy">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Blog Item 3 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">November 22, 2024</span>
+                                                <h3>Marine Hydrotherapy: Ancient Rituals in Modern Spas</h3>
+                                                <p>Exploring the physiological benefits of mineral-rich seawater therapies, thermal sea salt pools, and coastal breathing techniques.</p>
+                                                <h5 class="d-tag">Wellness</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/3.jpg" class="img-fluid" alt="Marine Hydrotherapy: Ancient Rituals in Modern Spas">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Blog Item 4 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">December 02, 2024</span>
+                                                <h3>Hidden Coves and Secluded Harbors: An Insider’s Guide</h3>
+                                                <p>Navigating untouched coastal inlets away from the crowds, featuring historical lighthouses and pristine marine sanctuaries.</p>
+                                                <h5 class="d-tag">Travel Guide</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/4.jpg" class="img-fluid" alt="Hidden Coves and Secluded Harbors: An Insider’s Guide">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Blog Item 5 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">December 14, 2024</span>
+                                                <h3>Preserving Island Heritage Through Sustainable Tourism</h3>
+                                                <p>How community-driven cultural initiatives protect indigenous crafts, folklore, and centuries-old fishing traditions.</p>
+                                                <h5 class="d-tag">Culture</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/5.jpg" class="img-fluid" alt="Preserving Island Heritage Through Sustainable Tourism">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Blog Item 6 -->
+                            <div class="col-lg-4 col-md-6">
+                                <div class="d-items">
+                                    <div class="card-image-1 mod-b">
+                                        <a href="blog-single.html" class="d-text">
+                                            <div class="d-inner">
+                                                <span class="atr-date">January 08, 2025</span>
+                                                <h3>Luminous Spaces: Bringing Coastal Light Indoors</h3>
+                                                <p>Interior design techniques utilizing natural linens, reflective lime plaster, and warm timber palettes to capture seaside atmosphere.</p>
+                                                <h5 class="d-tag">Design</h5>
+                                            </div>
+                                        </a>
+                                        <img src="images/blog/6.jpg" class="img-fluid" alt="Luminous Spaces: Bringing Coastal Light Indoors">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt50">
+                            <a href="blog.html" class="btn-main"><span>Browse Complete Journal Archive</span></a>
+                        </div>
+                    </div>
+                </section>
+                <!-- section blog close -->
+
+                <!-- section spotlight begin -->
+                <section id="section-spotlight" class="pt80 pb80" data-bgcolor="#1e1e1e">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <h4>Editorial Intelligence</h4>
+                                <h2 class="title">How We Review &amp; Document Destinations
+                                    <span class="small-border"></span>
+                                </h2>
+                                <p>Our editorial charter ensures every featured property and destination is evaluated thoroughly across multiple distinct criteria before being published.</p>
+
+                                <!-- Bootstrap Tab Component -->
+                                <div class="tab-default mt30">
+                                    <nav>
+                                        <div class="nav nav-tabs" id="editorial-tab" role="tablist">
+                                            <button class="nav-link active" id="tab-design-btn" data-bs-toggle="tab" data-bs-target="#tab-design" type="button" role="tab" aria-controls="tab-design" aria-selected="true">Architecture</button>
+                                            <button class="nav-link" id="tab-gastronomy-btn" data-bs-toggle="tab" data-bs-target="#tab-gastronomy" type="button" role="tab" aria-controls="tab-gastronomy" aria-selected="false">Gastronomy</button>
+                                            <button class="nav-link" id="tab-sustainability-btn" data-bs-toggle="tab" data-bs-target="#tab-sustainability" type="button" role="tab" aria-controls="tab-sustainability" aria-selected="false">Sustainability</button>
+                                        </div>
+                                    </nav>
+                                    <div class="tab-content pt20" id="editorial-tabContent">
+                                        <div class="tab-pane fade show active" id="tab-design" role="tabpanel" aria-labelledby="tab-design-btn">
+                                            <h5>Spatial Integrity &amp; Material Authenticity</h5>
+                                            <p>We analyze how architects harmonize structure with geography, assessing natural lighting, passive cross-ventilation, indigenous materials, and structural longevity in coastal climates.</p>
+                                        </div>
+                                        <div class="tab-pane fade" id="tab-gastronomy" role="tabpanel" aria-labelledby="tab-gastronomy-btn">
+                                            <h5>Culinary Authenticity &amp; Provenance</h5>
+                                            <p>We sample and document artisanal preparations, verifying regional supply chains, ethical marine harvests, and inventive interpretations of heirloom recipes.</p>
+                                        </div>
+                                        <div class="tab-pane fade" id="tab-sustainability" role="tabpanel" aria-labelledby="tab-sustainability-btn">
+                                            <h5>Ecological Footprint &amp; Community Stewardship</h5>
+                                            <p>We inspect water conservation systems, clean energy generation, reef regeneration, and the tangible economic benefit delivered to local communities.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-lg-6 mt-4 mt-lg-0">
+                                <div class="card-image-1 mod-b">
+                                    <a href="blog-single.html" class="d-text">
+                                        <div class="d-inner">
+                                            <span class="atr-date">Deep-Dive Analysis</span>
+                                            <h3>The Future of Sustainable Coastal Sanctuaries</h3>
+                                            <p>Read our comprehensive white paper examining 30 pioneering zero-impact resorts and historic preservations around the globe.</p>
+                                            <h5 class="d-tag">Special Report</h5>
+                                        </div>
+                                    </a>
+                                    <img src="images/background/2.jpg" class="img-fluid" alt="Editorial Spotlight">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- section spotlight close -->
+
+                <!-- section gallery begin -->
+                <section id="section-gallery" class="pt80 pb80">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-12 text-center">
+                                <h4>Visual Storytelling</h4>
+                                <h2 class="title center">Photo Essays &amp; Curated Moments
+                                    <span class="small-border"></span>
+                                </h2>
+                                <p class="lead mb50">A visual lens capturing coastal light, architecture, and tranquil seascapes.</p>
+                            </div>
+                        </div>
+
+                        <div id="gallery" class="row g-4">
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-1.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Morning Light on Coast</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-1.jpg" class="img-fluid" alt="Morning Light on Coast">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-2.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Minimalist Shoreline Lounge</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-2.jpg" class="img-fluid" alt="Minimalist Shoreline Lounge">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-3.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Infinity Seawater Horizon</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-3.jpg" class="img-fluid" alt="Infinity Seawater Horizon">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-4.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Botanical Courtyard</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-4.jpg" class="img-fluid" alt="Botanical Courtyard">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-5.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Artisan Culinary Detail</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-5.jpg" class="img-fluid" alt="Artisan Culinary Detail">
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4 item">
+                                <div class="de-image-hover">
+                                    <a href="images/gallery/gallery-item-6.jpg" class="image-popup">
+                                        <span class="dih-title-wrap">
+                                            <span class="dih-title">Sunset Over Caldera</span>
+                                        </span>
+                                        <span class="dih-overlay"></span>
+                                        <img src="images/gallery/gallery-item-6.jpg" class="img-fluid" alt="Sunset Over Caldera">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt40">
+                            <a href="gallery.html" class="btn-line"><span>View Complete Gallery</span></a>
+                        </div>
+                    </div>
+                </section>
+                <!-- section gallery close -->
+
+                <!-- section testimonials begin -->
+                <section id="section-testimonials" class="jarallax">
+                    <img src="images/background/4.jpg" class="jarallax-img" alt="">
+                    <div class="container">
+                        <div class="row gx-4">
+                            <div class="col-lg-12 text-center">
+                                <h4>Reader &amp; Critic Acclaim</h4>
+                                <h2 class="title center">What Discerning Travelers Say
+                                    <span class="small-border"></span>
+                                </h2>
+                            </div>
+
+                            <div class="col-md-8 offset-md-2 wow fadeInUp">
+                                <div id="testimonial-carousel-single" class="owl-carousel owl-theme wow fadeInUp">
+                                    <blockquote class="testimonial-big">
+                                        <span class="d-testi">"The Seaside Journal is our team's go-to portal for uncovering unvarnished, beautifully documented destination reviews. Their deep dives into architecture and gastronomy set a new standard in travel journalism."</span>
+                                        <span class="name">Elena Rossi, Architectural Digest Contributor</span>
+                                    </blockquote>
+                                    
+                                    <blockquote class="testimonial-big">
+                                        <span class="d-testi">"Every article on this portal provides rare local perspective and breathtaking photography. Thanks to their destination details, we discovered our favorite hidden cove retreat in the Aegean."</span>
+                                        <span class="name">Marcus Vance, Luxury Travel Editor</span>
+                                    </blockquote>
+                                    
+                                    <blockquote class="testimonial-big">
+                                        <span class="d-testi">"An indispensable digital archive for anyone passionate about coastal design, sustainable hospitality, and exquisite food culture. A truly elevated editorial experience."</span>
+                                        <span class="name">Sophie Chen, Global Lifestyle Critic</span>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- section testimonials close -->
+
+                <!-- section newsletter begin -->
+                <section id="section-newsletter" class="pt60 pb60 bg-color text-light">
+                    <div class="container">
+                        <div class="row align-items-center">
+                            <div class="col-lg-6">
+                                <h2 class="mb-2 text-white">Subscribe to The Seaside Journal</h2>
+                                <p class="lead mb-0 text-white-50">Receive our weekly curated digest of destination stories, architectural essays, and culinary dispatches in your inbox.</p>
+                            </div>
+                            <div class="col-lg-6 mt-4 mt-lg-0">
+                                <form class="row g-2 justify-content-lg-end" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Seaside Journal!');">
+                                    <div class="col-sm-8">
+                                        <input type="email" class="form-control form-control-lg" placeholder="Enter your email address..." required style="background: rgba(255,255,255,0.9); border:none; color:#111;">
+                                    </div>
+                                    <div class="col-sm-4">
+                                        <button type="submit" class="btn btn-dark btn-lg w-100" style="padding: 12px 20px; font-size: 14px; letter-spacing: 2px; text-transform: uppercase;">Subscribe</button>
+                                    </div>
+                                </form>
+                                <small class="text-white-50 d-block mt-2">No spam. Only curated travel intelligence. Unsubscribe at any time.</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- section newsletter close -->
+
+                <!-- footer begin -->
+                <footer class="footer-compact" style="background: #111215 !important; padding: 40px 0 25px 0; border-top: 1px solid rgba(255,255,255,0.08); position: relative; z-index: 10;">
+                    <div class="container">
+                        <div class="row align-items-center mb-3">
+                            <!-- Logo & Tagline -->
+                            <div class="col-lg-4 col-md-12 text-center text-lg-start mb-3 mb-lg-0">
+                                <a href="index.html">
+                                    <img class="logo mb-2" src="images/logo.png" alt="Seaside Portal" style="max-height: 32px;">
+                                </a>
+                                <p class="text-white-50 mb-0" style="font-size: 13px; line-height: 1.6;">Curated travel journalism, architectural retreats, and coastal lifestyle guides.</p>
+                            </div>
+
+                            <!-- Compact Navigation Links -->
+                            <div class="col-lg-5 col-md-8 text-center mb-3 mb-lg-0">
+                                <ul class="list-inline mb-0" style="font-size: 13px;">
+                                    <li class="list-inline-item mx-2"><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                                    <li class="list-inline-item mx-2"><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                                    <li class="list-inline-item mx-2"><a href="#section-details" class="text-white-50 text-decoration-none">Destinations</a></li>
+                                    <li class="list-inline-item mx-2"><a href="blog.html" class="text-white-50 text-decoration-none">Journal</a></li>
+                                    <li class="list-inline-item mx-2"><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                                    <li class="list-inline-item mx-2"><a href="contact.html" class="text-white-50 text-decoration-none">Contact</a></li>
+                                </ul>
+                            </div>
+
+                            <!-- Social Icons -->
+                            <div class="col-lg-3 col-md-4 text-center text-lg-end">
+                                <div class="social-icons" style="display: inline-block;">
+                                    <a href="#" class="me-2"><i class="fa fa-facebook fa-lg"></i></a>
+                                    <a href="#" class="me-2"><i class="fa fa-twitter fa-lg"></i></a>
+                                    <a href="#" class="me-2"><i class="fa fa-instagram fa-lg"></i></a>
+                                    <a href="#"><i class="fa fa-pinterest fa-lg"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Subfooter Row: Copyright & Inquiries -->
+                        <div class="pt-3 mt-3" style="border-top: 1px solid rgba(255,255,255,0.06);">
+                            <div class="row align-items-center">
+                                <div class="col-md-6 text-center text-md-start">
+                                    <small class="text-white-50" style="font-size: 12px;">&copy; Copyright 2024-2026 Seaside Portal. All rights reserved.</small>
+                                </div>
+                                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                                    <small class="text-white-50" style="font-size: 12px;">Editorial Desk: <a href="mailto:editor@seasideportal.com" class="id-color text-decoration-none">editor@seasideportal.com</a></small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" id="back-to-top"></a>
+                </footer>
+                <!-- footer close -->
+
+            </div>
+            <!-- content close -->
+
         </div>
 
         <!-- Javascript Files
@@ -177,7 +947,7 @@
                     var slides=[];
                     slides.push({image : 'images/slider/1.jpg', title : "<div class='slider-text'><h2 class='wow fadeInUp'>Relax</h2><a class='btn-line wow fadeInUp' data-wow-delay='.3s' href='about.html'><span>Our Facilities</span></a></div>", thumb : '', url : ''});  
 
-                    slides.push({image : 'images/slider/2.jpg', title : "<div class='slider-text'><h2 class='wow fadeInUp'>Comfort</h2><a class='btn-line wow fadeInUp' data-wow-delay='.3s' href='room-2-cols.html'><span>Choose Room</span></a></div>", thumb : '', url : ''});
+                    slides.push({image : 'images/slider/2.jpg', title : "<div class='slider-text'><h2 class='wow fadeInUp'>Comfort</h2><a class='btn-line wow fadeInUp' data-wow-delay='.3s' href='#section-details'><span>Explore Details</span></a></div>", thumb : '', url : ''});
                     
                     slides.push({image : 'images/slider/3.jpg', title : "<div class='slider-text'><h2 class='wow fadeInUp'>Happy</h2><a class='btn-line wow fadeInUp' data-wow-delay='.3s' href='about.html'><span>Our Facilities</span></a></div>", thumb : '', url : ''}); 
 
@@ -195,6 +965,9 @@
                     performance         :   0,
                     image_protect       :   1        // Disables image dragging and right click with Javascript
                 });
+
+                $('.slidenumber').html('1');
+                $('.totalslides').html(slides.length);
 
                 jQuery("#pauseplay").toggle(
                 function () {
